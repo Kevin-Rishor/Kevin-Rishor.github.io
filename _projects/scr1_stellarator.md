@@ -7,7 +7,7 @@ importance: 2
 category: research
 ---
 
-Since August 2022, I have contributed as a Student Research Assistant and **Lead Student Investigator** at the [Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)](https://www.tec.ac.cr/equipo-laboratorio-plasmas-energia-fusion-aplicaciones) at the **Costa Rica Institute of Technology (TEC)**, headed by Ph.D. Iván Vargas Blanco.
+Since August 2022, I have contributed as a **Student Research Assistant** at the [Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)](https://www.tec.ac.cr/equipo-laboratorio-plasmas-energia-fusion-aplicaciones) at the **Costa Rica Institute of Technology (TEC)**, headed by Ph.D. Iván Vargas Blanco.
 
 <div class="row">
     <div class="col-sm-8 mx-auto mt-3 mt-md-0">
@@ -21,4 +21,3 @@ Since August 2022, I have contributed as a Student Research Assistant and **Lead
 ### Role & Contributions
 
 - **Langmuir Probe Diagnostics**: Execute experimental protocols and statistical data analysis for **Stellarator SCR-1** plasma discharges—the only operating stellarator in Latin America—to characterize plasma parameters and discharge behavior.
-- **Student Research Pipeline Leadership**: As Lead Student Investigator, oversee ongoing student-led experimental workflows, maintaining technical documentation, experimental continuity, and technical support across multiple projects in the lab.

@@ -37,14 +37,13 @@ cv:
           - Developed Python data-processing pipelines for statistical data analysis of multi-channel diagnostic signals (Mirnov coils and 16-channel ECE radiometry) to identify plasma mode structures.
 
       - company: Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)
-        position: Student Research Assistant & Lead Student Investigator
+        position: Student Research Assistant
         location: Cartago, Costa Rica
         start_date: 2022-08
         end_date: present
         highlights:
           - Executed experimental protocols and statistical data analysis for Stellarator SCR-1 plasma discharges (the only stellarator in Latin America) using Langmuir probe diagnostics to characterize plasma behavior.
-          - Led experimental protocols on Plasma-Activated Water (PAW)-based sterilization using the world's largest-capacity experimental device, as part of a project with the IAEA and the National Children's Hospital of Costa Rica, and coordinated 3 undergraduate theses in optimizing and validating the PAW process.
-          - Oversee the laboratory's student-led research pipeline as Lead Student Investigator, maintaining technical documentation, experimental continuity, and technical support across ongoing projects.
+          - Participated in experimental protocols on Plasma-Activated Water (PAW)-based sterilization using the world's largest-capacity experimental device, as part of a project with the IAEA and the National Children's Hospital of Costa Rica, and helped to plan and execute 3 undergraduate theses in optimizing and validating the PAW process.
 
     Volunteer:
       - company: IEEE Nuclear and Plasma Sciences Society (NPSS) TEC Student Branch Chapter
@@ -145,7 +144,7 @@ cv:
       - name: Plasma-Activated Water (PAW) Sterilization & Continuous-Flow NMR
         summary: Experimental PAW sterilization program in collaboration with the IAEA and the National Children's Hospital of Costa Rica, plus corona-discharge screening and Halbach array NMR design.
         highlights:
-          - Led protocols on the world's largest-capacity experimental PAW device and coordinated 3 undergraduate theses
+          - Supported protocols on the world's largest-capacity experimental PAW device and helped to plan and execute 3 undergraduate theses
           - 2nd Place Poster at 43rd IEEE CONESCAPAN (2026) and poster at 8th LatAm NMR School (2025)
         start_date: 2022-08
         end_date: present

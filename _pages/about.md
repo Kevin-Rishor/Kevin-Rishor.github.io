@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Engineering Physics Licentiate Student at <a href="https://www.tec.ac.cr/">Tecnológico de Costa Rica (TEC)</a> · Lead Student Investigator at <a href="https://www.tec.ac.cr/equipo-laboratorio-plasmas-energia-fusion-aplicaciones">PlasmaLabTEC</a>
+subtitle: Engineering Physics Licentiate Student at <a href="https://www.tec.ac.cr/">Tecnológico de Costa Rica (TEC)</a> · Student Research Assistant at <a href="https://www.tec.ac.cr/equipo-laboratorio-plasmas-energia-fusion-aplicaciones">PlasmaLabTEC</a>
 
 profile:
   align: right
@@ -29,7 +29,7 @@ latest_posts:
 
 I am an Engineering Physics student at the **Costa Rica Institute of Technology (Tecnológico de Costa Rica, TEC)** working at the intersection of experimental and computational plasma physics. My research spans magnetically confined fusion plasmas in stellarators/heliotrons and atmospheric-pressure plasma applications.
 
-Since August 2022, I have been a Student Research Assistant and Lead Student Investigator at the **Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)**. There, I execute experimental protocols and statistical diagnostics on **Stellarator SCR-1** (the only stellarator in Latin America) using Langmuir probes, and lead experimental **Plasma-Activated Water (PAW)** sterilization protocols in collaboration with the **IAEA** and the **National Children's Hospital of Costa Rica** while coordinating three undergraduate theses.
+Since August 2022, I have been a Student Research Assistant at the **Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)**. There, I execute experimental protocols and statistical diagnostics on **Stellarator SCR-1** (the only stellarator in Latin America) using Langmuir probes, and contribute to experimental **Plasma-Activated Water (PAW)** sterilization protocols in collaboration with the **IAEA** and the **National Children's Hospital of Costa Rica**, where I helped to plan and execute three undergraduate theses.
 
 From August to October 2026, I completed a research exchange at the **Heliotron J Group, Institute of Advanced Energy (IAE), Kyoto University** (Uji, Japan), supervised by Prof. Shigeru Inagaki. As part of my Licentiate thesis, I developed an open-source Python analysis framework for Mirnov-coil and 16-channel ECE fluctuation diagnostics to characterize energetic-particle-driven MHD oscillations, radial localization, and nonlinear wave-wave coupling.
 
