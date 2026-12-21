@@ -6,7 +6,7 @@ subtitle: Engineering Physics Licentiate Student at <a href="https://www.tec.ac.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Heliotron J 3.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>PlasmaLabTEC, School of Physics</p>
