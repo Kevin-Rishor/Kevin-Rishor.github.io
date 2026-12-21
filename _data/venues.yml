@@ -1,9 +1,9 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"Thesis":
+  url: https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"CONESCAPAN":
+  color: "#0066cc"
 
-"Vision":
+"LatAm NMR":
   color: "#009f36"

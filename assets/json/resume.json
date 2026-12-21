@@ -1,221 +1,266 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Kevin E. Rishor-Villalobos",
+    "label": "Engineering Physics Student & Plasma Physics Researcher",
     "image": "",
-    "email": "einstein@example.com",
-    "phone": "(912) 123-4567",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "kevinrishor@gmail.com",
+    "url": "https://kevin-rishor.github.io",
+    "summary": "Engineering Physics student at Tecnológico de Costa Rica researching nuclear fusion and atmospheric plasmas through experimental diagnostics and computational physics.",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "city": "Cartago",
+      "countryCode": "CR",
+      "region": "Cartago"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Kevin-Rishor",
+        "url": "https://github.com/Kevin-Rishor"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "kevinrishor",
+        "url": "https://www.linkedin.com/in/kevinrishor"
+      },
+      {
+        "network": "ORCID",
+        "username": "0009-0008-8682-0670",
+        "url": "https://orcid.org/0009-0008-8682-0670"
+      }
+    ]
   },
   "work": [
     {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Princeton University, NJ",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity", "Description 2."]
+      "name": "Heliotron J Group, Institute of Advanced Energy, Kyoto University",
+      "position": "Research Exchange Student",
+      "location": "Uji, Kyoto, Japan",
+      "startDate": "2026-08",
+      "endDate": "2026-10",
+      "summary": "Undergraduate thesis research on magnetohydrodynamic oscillations in Heliotron J plasma discharges.",
+      "highlights": [
+        "Analyzed magnetohydrodynamic (MHD) oscillations and magnetic fluctuation spectra in Heliotron J plasma discharges as part of undergraduate thesis research.",
+        "Developed Python data-processing pipelines for statistical data analysis of multi-channel diagnostic signals to identify plasma mode structures."
+      ]
     },
     {
-      "name": "California Institute of Technology",
-      "position": "Visiting Professor",
-      "location": "Pasadena, California, US",
-      "startDate": "1933-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": ["Description 1.", "Description 2."]
-    },
-    {
-      "name": "Kaiser Wilhelm Institute for Physics",
-      "position": "Director",
-      "location": "Berlin, Germany",
-      "startDate": "1917-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "Karl-Ferdinand University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Prague, Czechoslovakia",
-      "startDate": "1911-01-01",
-      "endDate": "1917-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "University of Zurich",
-      "position": "Associate Professor of Theoretical Physics",
-      "location": "Zurich, Switzerland",
-      "startDate": "1909-01-01",
-      "endDate": "1911-01-01",
-      "summary": "",
-      "highlights": []
+      "name": "Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)",
+      "position": "Student Research Assistant & Lead Student Investigator",
+      "location": "Cartago, Costa Rica",
+      "startDate": "2022-08",
+      "endDate": "",
+      "summary": "Experimental and computational research in magnetic-confinement fusion and atmospheric plasmas.",
+      "highlights": [
+        "Executed experimental protocols and statistical data analysis for Stellarator SCR-1 plasma discharges (the only stellarator in Latin America) using Langmuir probe diagnostics to characterize plasma behavior.",
+        "Led experimental protocols on Plasma-Activated Water (PAW)-based sterilization using the world's largest-capacity experimental device, as part of a project with the IAEA and the National Children's Hospital of Costa Rica, and coordinated 3 undergraduate theses in optimizing and validating the PAW process.",
+        "Oversee the laboratory's student-led research pipeline as Lead Student Investigator, maintaining technical documentation, experimental continuity, and technical support across ongoing projects."
+      ]
     }
   ],
   "volunteer": [
     {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "organization": "IEEE Nuclear and Plasma Sciences Society (NPSS) TEC Student Branch Chapter",
+      "location": "Cartago, Costa Rica",
+      "position": "Vice-chair",
+      "startDate": "2026-06",
+      "endDate": "",
+      "summary": "Direct initiatives to cultivate community and facilitate networking opportunities at the national and Latin American levels, promoting collaboration and professional development in nuclear and plasma sciences."
+    },
+    {
+      "organization": "IEEE Nuclear and Plasma Sciences Society (NPSS) TEC Student Branch Chapter",
+      "location": "Cartago, Costa Rica",
+      "position": "Chair",
+      "startDate": "2025-04",
+      "endDate": "2026-06",
+      "summary": "Led chapter operations, academic events, and outreach promoting collaboration in nuclear and plasma sciences."
+    },
+    {
+      "organization": "Engineering Physics Student Association, TEC",
+      "location": "Cartago, Costa Rica",
+      "position": "Financial Secretary",
+      "startDate": "2025-01",
+      "endDate": "2025-12",
+      "summary": "Managed and secured funding to implement well-being activities for Engineering Physics students."
     }
   ],
   "education": [
     {
-      "institution": "University of Zurich",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Physics",
-      "studyType": "PhD",
-      "startDate": "1900-01-01",
-      "endDate": "1905-01-01",
-      "score": "",
-      "courses": ["Theory of Relativity"],
-      "highlights": ["Description 1.", "Description 2."]
-    },
-    {
-      "institution": "Eidgenössische Technische Hochschule",
-      "location": "Zurich, Switzerland",
-      "area": "Physics",
-      "studyType": "Federal teaching diploma",
-      "startDate": "1896-01-01",
-      "endDate": "1900-01-01",
-      "score": "",
-      "courses": [],
-      "highlights": ["Description 1.", "Description 2."]
+      "institution": "Costa Rica Institute of Technology (Tecnológico de Costa Rica)",
+      "location": "Cartago, Costa Rica",
+      "url": "https://www.tec.ac.cr/ingenieria-fisica",
+      "area": "Engineering Physics",
+      "studyType": "Licentiate Degree",
+      "startDate": "2022-01",
+      "endDate": "2027-06",
+      "highlights": ["Final Graduation Project: Analysis of magnetohydrodynamic oscillations at Heliotron J with Python (November 2026)."]
     }
   ],
   "awards": [
     {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "title": "2nd Place - Research to Real Life Poster Presentation, IEEE CTSOC",
+      "date": "2026-09",
+      "awarder": "43rd IEEE CONESCAPAN",
+      "summary": "Presented the screening of significant parameters for Plasma-Activated Water generation via corona discharge (forthcoming in Tecnología en Marcha)."
     },
     {
-      "title": "Max Planck Medal",
-      "date": "2029-01-01",
-      "awarder": "German Physical Society",
-      "summary": ""
+      "title": "Research Exchange Grant — Heliotron J Internship",
+      "date": "2026",
+      "awarder": "Instituto Tecnológico de Costa Rica (TEC)",
+      "summary": "Funding supporting undergraduate thesis research on Analysis of MHD Oscillations at Heliotron J with Python at Kyoto University."
+    },
+    {
+      "title": "Research Exchange Grant — Heliotron J Internship",
+      "date": "2026",
+      "awarder": "Federated College of Engineers and Architects of Costa Rica (CFIA)",
+      "summary": "Funding supporting undergraduate thesis research on Analysis of MHD Oscillations at Heliotron J with Python at Kyoto University."
+    },
+    {
+      "title": "1st Place - Aerohackathon II Edition",
+      "date": "2024-08",
+      "awarder": "AeronauTEC & Costa Rica Institute of Technology",
+      "summary": "Developed a fixed-wing aeromodel within 24 hours, tested through multiple flight rounds."
     }
   ],
   "certificates": [
     {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-location-dot"
+      "name": "Bayesian Data Analysis in Python",
+      "date": "2024-09",
+      "issuer": "DataCamp",
+      "icon": "fa-solid fa-certificate"
     },
     {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-tag"
+      "name": "Experimental Design in Python",
+      "date": "2024-09",
+      "issuer": "DataCamp",
+      "icon": "fa-solid fa-certificate"
     },
     {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-envelope"
+      "name": "Experimental Design",
+      "date": "2024-08",
+      "issuer": "Minitab",
+      "icon": "fa-solid fa-certificate"
     }
   ],
   "publications": [
     {
-      "name": "Zur Elektrodynamik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
+      "name": "Analysis of magnetohydrodynamic oscillations at Heliotron J with Python",
+      "publisher": "Costa Rica Institute of Technology (Licentiate Thesis)",
+      "releaseDate": "2026-11",
+      "url": "https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-/blob/main/Thesis.pdf",
+      "summary": "Automated open-source Python workflow characterizing energetic-particle-driven MHD oscillations, ECE radial localization, ECH-off transients, and surrogate-calibrated bicoherence in Heliotron J discharges #88653 and #88654."
     },
     {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
+      "name": "Screening of Significant Parameters for Plasma-Activated Water Generation via Corona Discharge",
+      "publisher": "43rd IEEE CONESCAPAN (Research to Real Life Poster Presentation, 2nd Place)",
+      "releaseDate": "2026-09",
+      "summary": "Experimental screening of process parameters governing corona-discharge Plasma-Activated Water generation. Forthcoming in the journal Tecnología en Marcha."
     },
     {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "Design proposal for a continuous-flow NMR spectroscopy system for the analysis of reactive oxygen and nitrogen species in plasma-activated water at the Plasma Laboratory for Fusion Energy and Applications of the Costa Rica Institute of Technology",
+      "publisher": "8th Latin American NMR School",
+      "releaseDate": "2025-07",
+      "summary": "Design proposal for a continuous-flow Halbach array NMR spectroscopy system for characterizing reactive oxygen and nitrogen species in Plasma-Activated Water."
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
+      "name": "Computational & Technical Skills",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python", "Minitab", "LaTeX", "COMSOL Multiphysics", "LabVIEW", "SOLIDWORKS", "AutoCAD", "Microsoft Office Suite"]
+    },
+    {
+      "name": "Plasma & Experimental Physics",
+      "icon": "fa-solid fa-atom",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "MHD Oscillation Analysis",
+        "Magnetic & Mirnov Probe Diagnostics",
+        "ECE Radiometry",
+        "Langmuir Probes",
+        "Bicoherence & Spectral Analysis",
+        "Plasma-Activated Water (PAW)"
       ]
+    },
+    {
+      "name": "Soft Skills",
+      "icon": "fa-solid fa-users",
+      "keywords": ["Leadership", "Teamwork", "Effective Communication", "Adaptability", "Experimentation", "Creative Problem-Solving", "Resilience"]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
+      "language": "Spanish",
+      "fluency": "Native",
       "icon": ""
     },
     {
       "language": "English",
-      "fluency": "Fluent",
+      "fluency": "C2 Proficiency",
+      "icon": ""
+    },
+    {
+      "language": "German",
+      "fluency": "Basic",
       "icon": ""
     }
   ],
   "interests": [
     {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
+      "name": "Research Areas",
+      "icon": "fa-solid fa-flask",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Nuclear Fusion",
+        "Stellarators & Heliotrons",
+        "Magnetohydrodynamics",
+        "Atmospheric Plasmas",
+        "Plasma-Activated Water",
+        "Statistical Signal Processing"
       ]
     }
   ],
   "references": [
     {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
+      "name": "PhD. Iván Vargas Blanco — Costa Rica Institute of Technology",
+      "icon": "fa-solid fa-user-tie",
+      "reference": "ivargas@itcr.ac.cr | Plasma and nuclear fusion physicist. Member of the International Fusion Research Council (IFRC) of the IAEA. Head and founder of the Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)."
     },
     {
-      "name": "Professor Jane Smith",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
+      "name": "PhD. Shigeru Inagaki — Kyoto University",
+      "icon": "fa-solid fa-user-tie",
+      "reference": "inagaki.shigeru.7s@kyoto-u.ac.jp | Plasma and nuclear fusion physicist. Professor in the Complex Plasma Systems Research Section at the Institute of Advanced Energy (IAE), Kyoto University, and faculty member of the Heliotron J Project."
     }
   ],
   "projects": [
     {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01"
+      "name": "Analysis of MHD Oscillations at Heliotron J with Python",
+      "summary": "Reproducible Python pipeline and Licentiate thesis analyzing Mirnov-coil and 16-channel ECE fluctuation diagnostics in Heliotron J, including an upstream jpack v0.9.7 bicoherence index-fix patch.",
+      "url": "https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-",
+      "highlights": [
+        "Resolved primary ~86-90 kHz mode structure (m = +3, n = -1 mod 4) and core ECE radial localization",
+        "500-surrogate asymptotic 1/K bicoherence convergence testing and upstream jpack v0.9.7 patch"
+      ],
+      "startDate": "2026-08",
+      "endDate": "2026-11"
+    },
+    {
+      "name": "Plasma-Activated Water (PAW) Sterilization & Continuous-Flow NMR",
+      "summary": "Experimental PAW sterilization program in collaboration with the IAEA and the National Children's Hospital of Costa Rica, plus corona-discharge screening and Halbach array NMR design.",
+      "highlights": [
+        "Led protocols on the world's largest-capacity experimental PAW device and coordinated 3 undergraduate theses",
+        "2nd Place Poster at 43rd IEEE CONESCAPAN (2026) and poster at 8th LatAm NMR School (2025)"
+      ],
+      "startDate": "2022-08",
+      "endDate": ""
+    },
+    {
+      "name": "Stellarator SCR-1 Diagnostics",
+      "summary": "Langmuir probe diagnostics, experimental execution, and statistical data analysis for Stellarator SCR-1 plasma discharges at PlasmaLabTEC.",
+      "startDate": "2022-08",
+      "endDate": ""
+    },
+    {
+      "name": "Aerohackathon II Edition (1st Place)",
+      "summary": "Designed, fabricated, and flight-tested a fixed-wing aeromodel within 24 hours with AeronauTEC and TEC.",
+      "startDate": "2024-08",
+      "endDate": "2024-08"
     }
   ]
 }
