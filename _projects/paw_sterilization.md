@@ -3,7 +3,9 @@ layout: page
 title: Plasma-Activated Water (PAW)
 description: Atmospheric plasma sterilization protocols (IAEA & National Children's Hospital) and diagnostic design for reactive species.
 importance: 3
-category: research
+category: Research
+lang: en
+alt_url: /es/projects/paw_sterilization/
 related_publications: true
 ---
 

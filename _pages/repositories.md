@@ -1,7 +1,9 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: Repositories
+lang: en
+alt_url: /es/repositories/
 description: Open-source plasma physics analysis pipelines and personal academic website.
 nav: true
 nav_order: 4

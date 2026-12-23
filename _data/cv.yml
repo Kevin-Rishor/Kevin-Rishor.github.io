@@ -98,7 +98,7 @@ cv:
         publisher: Costa Rica Institute of Technology (Licentiate Thesis)
         releaseDate: 2026-11
         url: https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-/blob/main/Thesis.pdf
-        summary: Automated open-source Python workflow characterizing energetic-particle-driven MHD oscillations, ECE radial localization, ECH-off transients, and surrogate-calibrated bicoherence in Heliotron J discharges #88653 and #88654.
+        summary: "Automated open-source Python workflow characterizing energetic-particle-driven MHD oscillations, ECE radial localization, ECH-off transients, and surrogate-calibrated bicoherence in Heliotron J discharges #88653 and #88654."
 
       - title: Screening of Significant Parameters for Plasma-Activated Water Generation via Corona Discharge
         authors:

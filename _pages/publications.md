@@ -1,7 +1,9 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
+lang: en
+alt_url: /es/publications/
 description: Theses and conference posters in reversed chronological order.
 nav: true
 nav_order: 2

@@ -4,7 +4,9 @@ title: Open-Source Plasma Signal Processing
 description: Index-corrected bicoherence estimators, poloidal NUDFT tools, and upstream jpack v0.9.7 patch in Python.
 img: assets/img/projects/heliotron_j_bicoherence.png
 importance: 4
-category: engineering
+category: Engineering
+lang: en
+alt_url: /es/projects/jpack_bicoherence/
 ---
 
 Alongside my Heliotron J thesis, I packaged reusable, low-dependency Python signal-processing modules (`numpy`, `scipy`) for magnetic-confinement fusion and general time-series analysis in [Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-](https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-).

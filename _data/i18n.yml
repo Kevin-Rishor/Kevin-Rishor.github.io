@@ -1,0 +1,245 @@
+en:
+  code: en
+  description: Engineering Physics student at Tecnológico de Costa Rica. Doing research in nuclear fusion and atmospheric plasmas via experimental and computational physics.
+  contact_note: The best way to reach me is via email.
+  nav:
+    toggle: Toggle navigation
+    current: (current)
+    search_title: Search
+    search_aria: Open search
+    theme_title: Change theme
+    theme_aria: Change color theme
+    lang_aria: Language selector
+    switch_to_en: Switch to English
+    switch_to_es: Cambiar a español
+  sections:
+    news: News
+    selected_publications: Selected Publications
+    references: References
+  news:
+    empty: No news so far...
+  projects:
+    thumbnail_alt: Project thumbnail
+    code_repo: Code Repository
+    github_stars: GitHub Stars
+  bib:
+    filter_placeholder: Type to filter
+    in_prefix: "In "
+    and_conj: "and "
+    more_author: more author
+    more_authors: more authors
+    click_to_view: click to view
+    awarded: Awarded
+    abs: Abs
+    bib: Bib
+    pdf: PDF
+    supp: Supp
+    video: Video
+    blog: Blog
+    code: Code
+    poster: Poster
+    slides: Slides
+    website: Website
+  months_short:
+    jan: Jan
+    feb: Feb
+    mar: Mar
+    apr: Apr
+    may: May
+    jun: Jun
+    jul: Jul
+    aug: Aug
+    sep: Sep
+    oct: Oct
+    nov: Nov
+    dec: Dec
+  months_full:
+    - January
+    - February
+    - March
+    - April
+    - May
+    - June
+    - July
+    - August
+    - September
+    - October
+    - November
+    - December
+  footer:
+    copyright: Copyright
+    powered_by: Powered by
+    with: with
+    theme: theme.
+    hosted_by: Hosted by
+    impressum: Impressum
+    last_updated: "Last updated:"
+  cv:
+    present: Present
+    unavailable_desc: CV rendering is unavailable.
+    empty: No CV data found. Please configure either RenderCV (cv.yml) or JSONResume (resume.json) data.
+    contact_info: Contact Information
+    name: Name
+    professional_title: Professional Title
+    email: Email
+    phone: Phone
+    location: Location
+    website: Website
+    summary: Professional Summary
+    sections:
+      Experience: Experience
+      Volunteer: Volunteer
+      Education: Education
+      Awards: Awards
+      Honors and Awards: Honors and Awards
+      Publications: Publications
+      Skills: Skills
+      Languages: Languages
+      Interests: Interests
+      Academic Interests: Academic Interests
+      Certificates: Certificates
+      Projects: Projects
+      Open Source Projects: Open Source Projects
+      References: References
+  search:
+    placeholder: Type to start searching
+    navigation: Navigation
+    dropdown: Dropdown
+    posts: Posts
+    projects: Projects
+    news: News
+    socials: Socials
+    theme: Theme
+    cv_pdf: CV PDF
+    email: Email
+    light_title: Change theme to light
+    light_desc: Change the theme of the site to Light
+    dark_title: Change theme to dark
+    dark_desc: Change the theme of the site to Dark
+    system_title: Use system default theme
+    system_desc: Change the theme of the site to System Default
+  toast:
+    email_copied: Email copied to clipboard
+
+es:
+  code: es
+  description: Estudiante de Ingeniería Física en el Tecnológico de Costa Rica. Investigación en fusión nuclear y plasmas atmosféricos mediante física experimental y computacional.
+  contact_note: La mejor forma de contactarme es por correo electrónico.
+  nav:
+    toggle: Alternar navegación
+    current: (actual)
+    search_title: Buscar
+    search_aria: Abrir búsqueda
+    theme_title: Cambiar tema
+    theme_aria: Cambiar tema de color
+    lang_aria: Selector de idioma
+    switch_to_en: Switch to English
+    switch_to_es: Cambiar a español
+  sections:
+    news: Noticias
+    selected_publications: Publicaciones Seleccionadas
+    references: Referencias
+  news:
+    empty: No hay noticias por el momento...
+  projects:
+    thumbnail_alt: Miniatura del proyecto
+    code_repo: Repositorio de código
+    github_stars: Estrellas en GitHub
+  bib:
+    filter_placeholder: Escriba para filtrar
+    in_prefix: "En "
+    and_conj: "y "
+    more_author: autor más
+    more_authors: autores más
+    click_to_view: clic para ver
+    awarded: Premiado
+    abs: Resumen
+    bib: Bib
+    pdf: PDF
+    supp: Supl.
+    video: Video
+    blog: Blog
+    code: Código
+    poster: Póster
+    slides: Diapositivas
+    website: Sitio web
+  months_short:
+    jan: Ene
+    feb: Feb
+    mar: Mar
+    apr: Abr
+    may: May
+    jun: Jun
+    jul: Jul
+    aug: Ago
+    sep: Sep
+    oct: Oct
+    nov: Nov
+    dec: Dic
+  months_full:
+    - enero
+    - febrero
+    - marzo
+    - abril
+    - mayo
+    - junio
+    - julio
+    - agosto
+    - septiembre
+    - octubre
+    - noviembre
+    - diciembre
+  footer:
+    copyright: Derechos de autor
+    powered_by: Desarrollado con
+    with: y el tema
+    theme: ""
+    hosted_by: Alojado en
+    impressum: Aviso legal
+    last_updated: "Última actualización:"
+  cv:
+    present: Presente
+    unavailable_desc: La visualización del CV no está disponible.
+    empty: No se encontraron datos del CV.
+    contact_info: Información de Contacto
+    name: Nombre
+    professional_title: Título Profesional
+    email: Correo electrónico
+    phone: Teléfono
+    location: Ubicación
+    website: Sitio web
+    summary: Resumen Profesional
+    sections:
+      Experience: Experiencia
+      Volunteer: Voluntariado
+      Education: Educación
+      Awards: Premios y Becas
+      Honors and Awards: Premios y Distinciones
+      Publications: Publicaciones
+      Skills: Habilidades
+      Languages: Idiomas
+      Interests: Intereses
+      Academic Interests: Intereses Académicos
+      Certificates: Certificaciones
+      Projects: Proyectos
+      Open Source Projects: Proyectos de Código Abierto
+      References: Referencias
+  search:
+    placeholder: Escriba para buscar
+    navigation: Navegación
+    dropdown: Menú desplegable
+    posts: Publicaciones
+    projects: Proyectos
+    news: Noticias
+    socials: Redes
+    theme: Tema
+    cv_pdf: CV PDF
+    email: Correo electrónico
+    light_title: Cambiar a tema claro
+    light_desc: Cambia el tema del sitio a claro
+    dark_title: Cambiar a tema oscuro
+    dark_desc: Cambia el tema del sitio a oscuro
+    system_title: Usar tema del sistema
+    system_desc: Usa el tema predeterminado del sistema
+  toast:
+    email_copied: Correo copiado al portapapeles

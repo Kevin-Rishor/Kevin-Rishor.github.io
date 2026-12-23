@@ -4,7 +4,9 @@ title: Stellarator SCR-1 Diagnostics
 description: Langmuir probe diagnostics, experimental execution, and statistical plasma characterization at PlasmaLabTEC.
 img: assets/img/projects/plasmalabtec.jpg
 importance: 2
-category: research
+category: Research
+lang: en
+alt_url: /es/projects/scr1_stellarator/
 ---
 
 Since August 2022, I have contributed as a **Student Research Assistant** at the [Plasma Laboratory for Fusion Energy and Applications (PlasmaLabTEC)](https://www.tec.ac.cr/equipo-laboratorio-plasmas-energia-fusion-aplicaciones) at the **Costa Rica Institute of Technology (TEC)**, headed by Ph.D. Iván Vargas Blanco.

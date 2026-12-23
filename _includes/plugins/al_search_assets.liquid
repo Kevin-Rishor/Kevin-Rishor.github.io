@@ -1,0 +1,197 @@
+{% assign current_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[current_lang] | default: site.data.i18n.en %}
+{% if current_lang == 'es' %}
+  {% assign home_url = '/es/' %}
+{% else %}
+  {% assign home_url = '/' %}
+{% endif %}
+<script type="module" src="{{ '/assets/al_search/js/search/ninja-keys.min.js' | relative_url }}"></script>
+<ninja-keys hideBreadcrumbs noAutoLoadMdIcons placeholder="{{ t.search.placeholder }}"></ninja-keys>
+<script src="{{ '/assets/al_search/js/search-setup.js' | relative_url }}"></script>
+<script>
+  const ninja = document.querySelector('ninja-keys');
+
+  ninja.data = [
+    {%- assign about_title = site.pages | where: "permalink", home_url | map: "title" | first | strip -%}
+    {
+      id: "nav-{{ about_title | slugify }}",
+      title: {{ about_title | truncatewords: 13 | jsonify }},
+      section: {{ t.search.navigation | jsonify }},
+      handler: () => {
+        window.location.href = {{ home_url | relative_url | jsonify }};
+      },
+    },
+    {%- assign sorted_pages = site.pages | sort: "nav_order" -%}
+    {%- for p in sorted_pages -%}
+      {%- assign p_lang = p.lang | default: 'en' -%}
+      {%- if p.nav and p.autogen == null and p_lang == current_lang -%}
+        {%- if p.dropdown -%}
+          {%- for child in p.children -%}
+            {%- unless child.title == 'divider' -%}
+              {
+                {%- assign title = child.title | strip -%}
+                {%- if child.permalink contains "/blog/" -%}{%- assign url = "/blog/" -%}{%- else -%}{%- assign url = child.permalink -%}{%- endif -%}
+                id: "dropdown-{{ title | slugify }}",
+                title: {{ title | truncatewords: 13 | jsonify }},
+                description: {{ child.description | strip_html | strip_newlines | strip | jsonify }},
+                section: {{ t.search.dropdown | jsonify }},
+                handler: () => {
+                  window.location.href = {{ url | relative_url | jsonify }};
+                },
+              },
+            {%- endunless -%}
+          {%- endfor -%}
+        {%- else -%}
+          {
+            {%- assign title = p.title | strip -%}
+            {%- if p.permalink contains "/blog/" -%}{%- assign url = "/blog/" -%}{%- else -%}{%- assign url = p.url -%}{%- endif -%}
+            id: "nav-{{ title | slugify }}",
+            title: {{ title | truncatewords: 13 | jsonify }},
+            description: {{ p.description | strip_html | strip_newlines | strip | jsonify }},
+            section: {{ t.search.navigation | jsonify }},
+            handler: () => {
+              window.location.href = {{ url | relative_url | jsonify }};
+            },
+          },
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for collection in site.collections -%}
+      {%- if collection.label != 'posts' -%}
+        {%- if collection.label == 'projects' -%}
+          {%- assign section_label = t.search.projects -%}
+        {%- elsif collection.label == 'news' -%}
+          {%- assign section_label = t.search.news -%}
+        {%- else -%}
+          {%- assign section_label = collection.label | capitalize -%}
+        {%- endif -%}
+        {%- for item in collection.docs -%}
+          {%- assign item_lang = item.lang | default: 'en' -%}
+          {%- if item_lang == current_lang -%}
+            {
+              {%- if item.inline -%}
+                {%- assign title = item.content | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | strip -%}
+              {%- else -%}
+                {%- assign title = item.title | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | strip -%}
+              {%- endif -%}
+              id: "{{ collection.label }}-{{ title | slugify }}",
+              title: {{ title | emojify | truncatewords: 13 | jsonify }},
+              description: {{ item.description | strip_html | strip_newlines | strip | jsonify }},
+              section: {{ section_label | jsonify }},
+              {%- unless item.inline -%}
+                handler: () => {
+                  window.location.href = {{ item.url | relative_url | jsonify }};
+                },
+              {%- endunless -%}
+            },
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if site.socials_in_search -%}
+      {%- for social in site.data.socials -%}
+        {%- if current_lang == 'es' and social[0] == 'cv_pdf' -%}{%- continue -%}{%- endif -%}
+        {%- case social[0] -%}
+          {%- when "cv_pdf" -%}
+            {
+              id: 'social-cv-pdf',
+              title: {{ t.search.cv_pdf | jsonify }},
+              section: {{ t.search.socials | jsonify }},
+              handler: () => {
+                window.open({{ social[1] | relative_url | jsonify }}, "_blank");
+              },
+            },
+          {%- when "email" -%}
+            {%- assign email_parts = social[1] | split: '@' -%}
+            {
+              id: 'social-email',
+              title: {{ t.search.email | jsonify }},
+              section: {{ t.search.socials | jsonify }},
+              handler: () => {
+                const el = document.querySelector(".al-email-protect");
+                if (el) {
+                  el.click();
+                } else {
+                  window.location.href = "mail" + "to:" + {{ email_parts[0] | jsonify }} + "@" + {{ email_parts[1] | jsonify }};
+                }
+              },
+            },
+          {%- when "github_username" -%}
+            {
+              id: 'social-github',
+              title: 'GitHub',
+              section: {{ t.search.socials | jsonify }},
+              handler: () => {
+                window.open("https://github.com/{{ social[1] }}", "_blank");
+              },
+            },
+          {%- when "linkedin_username" -%}
+            {
+              id: 'social-linkedin',
+              title: 'LinkedIn',
+              section: {{ t.search.socials | jsonify }},
+              handler: () => {
+                window.open("https://www.linkedin.com/in/{{ social[1] }}", "_blank");
+              },
+            },
+          {%- when "orcid_id" -%}
+            {
+              id: 'social-orcid',
+              title: 'ORCID',
+              section: {{ t.search.socials | jsonify }},
+              handler: () => {
+                window.open("https://orcid.org/{{ social[1] }}", "_blank");
+              },
+            },
+        {%- endcase -%}
+      {%- endfor -%}
+    {%- endif -%}
+    {%- if site.enable_darkmode -%}
+      {
+        id: 'light-theme',
+        title: {{ t.search.light_title | jsonify }},
+        description: {{ t.search.light_desc | jsonify }},
+        section: {{ t.search.theme | jsonify }},
+        handler: () => {
+          setThemeSetting("light");
+        },
+      },
+      {
+        id: 'dark-theme',
+        title: {{ t.search.dark_title | jsonify }},
+        description: {{ t.search.dark_desc | jsonify }},
+        section: {{ t.search.theme | jsonify }},
+        handler: () => {
+          setThemeSetting("dark");
+        },
+      },
+      {
+        id: 'system-theme',
+        title: {{ t.search.system_title | jsonify }},
+        description: {{ t.search.system_desc | jsonify }},
+        section: {{ t.search.theme | jsonify }},
+        handler: () => {
+          setThemeSetting("system");
+        },
+      },
+    {%- endif -%}
+  ];
+</script>
+<script src="{{ '/assets/al_search/js/shortcut-key.js' | relative_url }}"></script>
+{% if current_lang == 'es' %}
+  <script>
+    (function () {
+      const target = {{ t.toast.email_copied | jsonify }};
+      const translateToast = () => {
+        const el = document.getElementById("al-email-copied-toast");
+        if (el && el.textContent === "Email copied to clipboard") {
+          el.textContent = target;
+        }
+      };
+      const observer = new MutationObserver(translateToast);
+      if (document.body) {
+        observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+      }
+    })();
+  </script>
+{% endif %}

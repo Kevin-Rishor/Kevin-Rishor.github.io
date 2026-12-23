@@ -1,0 +1,197 @@
+cv:
+  name: Kevin E. Rishor-Villalobos
+  label: Estudiante de Ingeniería Física e Investigador en Física de Plasmas
+  email: kevinrishor@gmail.com
+  location: Cartago, Costa Rica
+  image: ""
+  summary: Estudiante de Ingeniería Física en el Tecnológico de Costa Rica dedicado a la investigación en fusión nuclear y plasmas atmosféricos mediante diagnósticos experimentales y física computacional.
+
+  social_networks:
+    - network: GitHub
+      username: Kevin-Rishor
+    - network: LinkedIn
+      username: kevinrishor
+    - network: ORCID
+      username: 0009-0008-8682-0670
+
+  sections:
+    Education:
+      - institution: Tecnológico de Costa Rica (TEC)
+        location: Cartago, Costa Rica
+        url: https://www.tec.ac.cr/ingenieria-fisica
+        area: Ingeniería Física
+        studyType: Licenciatura
+        start_date: 2022-01
+        end_date: 2027-06
+        highlights:
+          - "Proyecto Final de Graduación: Analysis of magnetohydrodynamic oscillations at Heliotron J with Python (noviembre de 2026)."
+
+    Experience:
+      - company: Grupo Heliotron J, Instituto de Energía Avanzada (IAE), Universidad de Kioto
+        position: Estudiante de Intercambio de Investigación
+        location: Uji, Kioto, Japón
+        start_date: 2026-08
+        end_date: 2026-10
+        highlights:
+          - Analicé oscilaciones magnetohidrodinámicas (MHD) y espectros de fluctuaciones magnéticas en descargas de plasma de Heliotron J como parte de la tesis de licenciatura.
+          - Desarrollé flujos de procesamiento de datos en Python para el análisis estadístico de señales multicanal de diagnóstico (bobinas de Mirnov y radiometría ECE de 16 canales) con el fin de identificar estructuras modales del plasma.
+
+      - company: Laboratorio de Plasmas para Energía de Fusión y Aplicaciones (PlasmaLabTEC)
+        position: Asistente de Investigación Estudiantil
+        location: Cartago, Costa Rica
+        start_date: 2022-08
+        end_date: presente
+        highlights:
+          - Ejecuté protocolos experimentales y análisis estadístico de datos para descargas de plasma en el Stellarator SCR-1 (el único stellarator en América Latina) utilizando diagnósticos con sondas de Langmuir para caracterizar el comportamiento del plasma.
+          - Participé en protocolos experimentales de esterilización basada en Agua Activada por Plasma (PAW) utilizando el dispositivo experimental de mayor capacidad del mundo, como parte de un proyecto con el OIEA (IAEA) y el Hospital Nacional de Niños de Costa Rica, y ayudé a planificar y ejecutar 3 tesis de licenciatura orientadas a optimizar y validar el proceso PAW.
+
+    Volunteer:
+      - company: Capítulo Estudiantil IEEE Nuclear and Plasma Sciences Society (NPSS), TEC
+        position: Vicepresidente
+        location: Cartago, Costa Rica
+        start_date: 2026-06
+        end_date: presente
+        highlights:
+          - Impulso iniciativas para fomentar la comunidad y facilitar oportunidades de vinculación a nivel nacional y latinoamericano, promoviendo la colaboración y el desarrollo profesional en ciencias nucleares y de plasmas.
+
+      - company: Capítulo Estudiantil IEEE Nuclear and Plasma Sciences Society (NPSS), TEC
+        position: Presidente
+        location: Cartago, Costa Rica
+        start_date: 2025-04
+        end_date: 2026-06
+        highlights:
+          - Dirigí las operaciones del capítulo, eventos académicos y actividades de divulgación para promover la colaboración en ciencias nucleares y de plasmas.
+
+      - company: Asociación de Estudiantes de Ingeniería Física, TEC
+        position: Secretario Financiero
+        location: Cartago, Costa Rica
+        start_date: 2025-01
+        end_date: 2025-12
+        highlights:
+          - Gestioné y conseguí financiamiento para implementar actividades de bienestar dirigidas a estudiantes de Ingeniería Física.
+
+    Awards:
+      - title: 2.º Lugar — Presentación de Pósters Research to Real Life, IEEE CTSOC
+        date: 2026-09
+        awarder: 43.ª edición de IEEE CONESCAPAN
+        summary: Presentación del tamizaje de parámetros significativos para la generación de Agua Activada por Plasma mediante descarga corona (próximamente en la revista Tecnología en Marcha).
+
+      - title: Beca de Intercambio de Investigación — Pasantía en Heliotron J
+        date: 2026
+        awarder: Tecnológico de Costa Rica (TEC)
+        summary: Financiamiento para respaldar la investigación de tesis en Analysis of MHD Oscillations at Heliotron J with Python en la Universidad de Kioto.
+
+      - title: Beca de Intercambio de Investigación — Pasantía en Heliotron J
+        date: 2026
+        awarder: Colegio Federado de Ingenieros y de Arquitectos de Costa Rica (CFIA)
+        summary: Financiamiento para respaldar la investigación de tesis en Analysis of MHD Oscillations at Heliotron J with Python en la Universidad de Kioto.
+
+      - title: 1.er Lugar — Aerohackathon II Edición
+        date: 2024-08
+        awarder: AeronauTEC y Tecnológico de Costa Rica
+        summary: Desarrollo de un aeromodelo de ala fija en 24 horas, evaluado posteriormente en múltiples rondas de vuelo.
+
+    Publications:
+      - title: Analysis of magnetohydrodynamic oscillations at Heliotron J with Python
+        authors:
+          - Kevin Enrique Rishor Villalobos
+        publisher: Tecnológico de Costa Rica (Tesis de Licenciatura)
+        releaseDate: 2026-11
+        url: https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-/blob/main/Thesis.pdf
+        summary: "Flujo automatizado en Python de código abierto para caracterizar oscilaciones MHD impulsadas por partículas energéticas, localización radial ECE, transitorios tras el apagado de ECH y bicoherencia calibrada con señales sustitutas en las descargas #88653 y #88654 de Heliotron J."
+
+      - title: Screening of Significant Parameters for Plasma-Activated Water Generation via Corona Discharge
+        authors:
+          - Kevin Enrique Rishor Villalobos
+        publisher: 43.ª IEEE CONESCAPAN (Presentación de Pósters Research to Real Life, 2.º Lugar)
+        releaseDate: 2026-09
+        summary: Tamizaje experimental de parámetros de proceso que rigen la generación de Agua Activada por Plasma mediante descarga corona. Próximamente en la revista Tecnología en Marcha.
+
+      - title: Design proposal for a continuous-flow NMR spectroscopy system for the analysis of reactive oxygen and nitrogen species in plasma-activated water at the Plasma Laboratory for Fusion Energy and Applications of the Costa Rica Institute of Technology
+        authors:
+          - Kevin Rishor-Villalobos
+          - Alejandro José Hernández-Arce
+        publisher: 8.ª Escuela Latinoamericana de RMN
+        releaseDate: 2025-07
+        summary: Propuesta de diseño de un sistema de espectroscopía RMN de flujo continuo con arreglo Halbach para caracterizar especies reactivas de oxígeno y nitrógeno en Agua Activada por Plasma.
+
+    Certificates:
+      - name: Bayesian Data Analysis in Python
+        date: 2024-09
+        issuer: DataCamp
+        icon: fa-solid fa-certificate
+
+      - name: Experimental Design in Python
+        date: 2024-09
+        issuer: DataCamp
+        icon: fa-solid fa-certificate
+
+      - name: Experimental Design
+        date: 2024-08
+        issuer: Minitab
+        icon: fa-solid fa-certificate
+
+    Projects:
+      - name: Análisis de Oscilaciones MHD en Heliotron J con Python
+        summary: Flujo reproducible en Python y tesis de licenciatura para analizar diagnósticos de bobinas de Mirnov y radiometría ECE de 16 canales en Heliotron J, incluyendo un parche de corrección de bicoherencia para jpack v0.9.7.
+        url: https://github.com/Kevin-Rishor/Analysis-of-MHD-oscillations-at-Heliotron-J-with-Python-
+        highlights:
+          - Estructura modal primaria resuelta en ~86–90 kHz (m = +3, n = -1 mod 4) y localización radial ECE en el núcleo
+          - Convergencia asintótica 1/K de bicoherencia con 500 sustitutos y parche para jpack v0.9.7
+        start_date: 2026-08
+        end_date: 2026-11
+
+      - name: Esterilización con Agua Activada por Plasma (PAW) y RMN de Flujo Continuo
+        summary: Programa experimental de esterilización con PAW en colaboración con el OIEA (IAEA) y el Hospital Nacional de Niños de Costa Rica, además de tamizaje por descarga corona y diseño de RMN con arreglo Halbach.
+        highlights:
+          - Apoyo en protocolos sobre el dispositivo experimental de PAW de mayor capacidad del mundo y colaboración en la planificación y ejecución de 3 tesis de licenciatura
+          - 2.º Lugar en póster en la 43.ª IEEE CONESCAPAN (2026) y póster en la 8.ª Escuela Latinoamericana de RMN (2025)
+        start_date: 2022-08
+        end_date: presente
+
+      - name: Diagnósticos del Stellarator SCR-1
+        summary: Diagnósticos con sondas de Langmuir, ejecución experimental y análisis estadístico de datos para descargas de plasma en el Stellarator SCR-1 en PlasmaLabTEC.
+        start_date: 2022-08
+        end_date: presente
+
+      - name: Aerohackathon II Edición (1.er Lugar)
+        summary: Diseño, fabricación y pruebas de vuelo de un aeromodelo de ala fija en 24 horas con AeronauTEC y el TEC.
+        start_date: 2024-08
+        end_date: 2024-08
+
+    Skills:
+      - name: Habilidades Computacionales y Técnicas
+        icon: fa-solid fa-code
+        keywords: "Python, Minitab, LaTeX, COMSOL Multiphysics, LabVIEW, SOLIDWORKS, AutoCAD, Microsoft Office Suite"
+
+      - name: Física de Plasmas y Experimental
+        icon: fa-solid fa-atom
+        keywords: "Análisis de oscilaciones MHD, Diagnósticos magnéticos y bobinas de Mirnov, Radiometría ECE, Sondas de Langmuir, Bicoherencia y análisis espectral, Agua Activada por Plasma (PAW)"
+
+      - name: Habilidades Blandas
+        icon: fa-solid fa-users
+        keywords: "Liderazgo, Trabajo en equipo, Comunicación efectiva, Adaptabilidad, Experimentación, Resolución creativa de problemas, Resiliencia"
+
+    Languages:
+      - name: Español
+        summary: "Nativo"
+
+      - name: Inglés
+        summary: "Nivel C2"
+
+      - name: Alemán
+        summary: "Básico"
+
+    Interests:
+      - name: Áreas de Investigación
+        icon: fa-solid fa-flask
+        keywords: "Fusión nuclear, Stellarators y heliotrones, Magnetohidrodinámica, Plasmas atmosféricos, Agua Activada por Plasma, Procesamiento estadístico de señales"
+
+    References:
+      - name: Dr. Iván Vargas Blanco — Tecnológico de Costa Rica
+        icon: fa-solid fa-user-tie
+        reference: "ivargas@itcr.ac.cr | Físico de plasmas y fusión nuclear. Miembro del Consejo Internacional de Investigación en Fusión (IFRC) del OIEA (IAEA). Coordinador y fundador del Laboratorio de Plasmas para Energía de Fusión y Aplicaciones (PlasmaLabTEC)."
+
+      - name: Dr. Shigeru Inagaki — Universidad de Kioto
+        icon: fa-solid fa-user-tie
+        reference: "inagaki.shigeru.7s@kyoto-u.ac.jp | Físico de plasmas y fusión nuclear. Profesor en la Sección de Investigación de Sistemas Complejos de Plasma del Instituto de Energía Avanzada (IAE), Universidad de Kioto, y miembro del Proyecto Heliotron J."

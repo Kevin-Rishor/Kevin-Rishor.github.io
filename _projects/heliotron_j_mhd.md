@@ -4,7 +4,9 @@ title: Heliotron J MHD Analysis
 description: Automated Python framework characterizing MHD oscillations, ECE localization, and nonlinear wave-wave coupling at Kyoto University.
 img: assets/img/projects/heliotron_j_mode_map.png
 importance: 1
-category: research
+category: Research
+lang: en
+alt_url: /es/projects/heliotron_j_mhd/
 related_publications: true
 ---
 

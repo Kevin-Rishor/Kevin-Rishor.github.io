@@ -1,6 +1,6 @@
 ---
 layout: page
-title: plugins
+title: Plugins
 permalink: /plugins/
 nav: false
 published: false

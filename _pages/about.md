@@ -1,7 +1,9 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
+lang: en
+alt_url: /es/
 subtitle: Engineering Physics Licentiate Student at <a href="https://www.tec.ac.cr/">Tecnológico de Costa Rica (TEC)</a> · Student Research Assistant at <a href="https://www.tec.ac.cr/equipo-laboratorio-plasmas-energia-fusion-aplicaciones">PlasmaLabTEC</a>
 
 profile:
@@ -38,19 +40,28 @@ I also serve as Vice-chair (and previously Chair) of the **IEEE Nuclear and Plas
 <div class="clearfix"></div>
 
 <h2>
-  <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+  <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
 </h2>
 {% include news.liquid limit=true %}
 
 <h2>
-  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a>
 </h2>
 {% include selected_papers.liquid %}
 
 <div class="social">
   <div class="contact-icons">
     {% capture social_html %}{% social_links %}{% endcapture -%}
-    {{- social_html | replace: " title='Email'", '' | al_email_protect_html | replace: 'class="al-email-protect"', 'class="al-email-protect" title="Email"' -}}
+    {{-
+      social_html
+      | replace: " title='Email'", ''
+      | replace: "title='Cv pdf'", "title='CV PDF'"
+      | replace: "title='Github username'", "title='GitHub'"
+      | replace: "title='Linkedin username'", "title='LinkedIn'"
+      | replace: "title='Orcid id'", "title='ORCID'"
+      | al_email_protect_html
+      | replace: 'class="al-email-protect "', 'class="al-email-protect" title="Email"'
+    -}}
   </div>
 
   <div class="contact-note">{{ site.contact_note }}</div>
