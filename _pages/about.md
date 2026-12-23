@@ -13,11 +13,11 @@ profile:
     <p>Costa Rica Institute of Technology</p>
     <p>Cartago, Costa Rica</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # rendered manually below so the email icon passes through al_email_protect_html
+social: false # rendered manually below so the email icon passes through al_email_protect_html
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # rendered manually below to keep layout order
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -34,3 +34,24 @@ Since August 2022, I have been a Student Research Assistant at the **Plasma Labo
 From August to October 2026, I completed a research exchange at the **Heliotron J Group, Institute of Advanced Energy (IAE), Kyoto University** (Uji, Japan), supervised by Prof. Shigeru Inagaki. As part of my Licentiate thesis, I developed an open-source Python analysis framework for Mirnov-coil and 16-channel ECE fluctuation diagnostics to characterize energetic-particle-driven MHD oscillations, radial localization, and nonlinear wave-wave coupling.
 
 I also serve as Vice-chair (and previously Chair) of the **IEEE Nuclear and Plasma Sciences Society (NPSS) TEC Student Branch Chapter**, promoting collaboration and networking in nuclear and plasma sciences across Costa Rica and Latin America. Feel free to explore my [projects](/projects/), [publications](/publications/), and [CV](/cv/).
+
+<div class="clearfix"></div>
+
+<h2>
+  <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+</h2>
+{% include news.liquid limit=true %}
+
+<h2>
+  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+</h2>
+{% include selected_papers.liquid %}
+
+<div class="social">
+  <div class="contact-icons">
+    {% capture social_html %}{% social_links %}{% endcapture -%}
+    {{- social_html | replace: " title='Email'", '' | al_email_protect_html | replace: 'class="al-email-protect"', 'class="al-email-protect" title="Email"' -}}
+  </div>
+
+  <div class="contact-note">{{ site.contact_note }}</div>
+</div>
