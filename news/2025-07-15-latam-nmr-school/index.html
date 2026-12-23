@@ -21,150 +21,192 @@
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://kevin-rishor.github.io/news/2025-07-15-latam-nmr-school/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> <link rel="stylesheet" href="/assets/al_email_protect/css/email-protect.css"> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Kevin</span> E. Rishor-Villalobos </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Latam Nmr School</h1> <p class="post-meta"> Created on July 15, 2025 </p> <p class="post-tags"> <i class="fa-solid fa-calendar fa-sm"></i> 2025 </p> </header> <article class="post-content"> <div id="markdown-content"> <p>Presented our poster proposing a continuous-flow Halbach array NMR spectroscopy system for reactive oxygen and nitrogen species in Plasma-Activated Water at the <strong>8th Latin American NMR School</strong> in Cartago, Costa Rica.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Kevin E. Rishor-Villalobos. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 23, 2026. </div> </footer> <script>
+  </script> <link rel="stylesheet" href="/assets/al_email_protect/css/email-protect.css"> </head> <body class="fixed-top-nav "> <style>
+  .lang-switcher {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    margin-left: 0.25rem;
+    font-size: 0.85rem;
+    line-height: 1;
+  }
+  .lang-switcher .lang-link {
+    padding: 0.5rem 0.25rem;
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: color 0.15s ease-in-out;
+  }
+  .lang-switcher .lang-link:hover {
+    color: var(--global-hover-color);
+  }
+  .lang-switcher .lang-link.is-active {
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+  .lang-switcher .lang-sep {
+    color: var(--global-text-color-light);
+    opacity: 0.45;
+    user-select: none;
+    padding: 0 0.1rem;
+  }
+  @media (min-width: 576px) {
+    .lang-switcher {
+      transform: translateY(1px);
+    }
+  }
+  @media (max-width: 575.98px) {
+    .lang-switcher {
+      margin-left: 0;
+      padding: 0.25rem 0;
+    }
+  }
+</style> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Kevin</span> E. Rishor-Villalobos </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">Projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">Repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> <li class="nav-item lang-switcher" aria-label="Language selector"> <a class="lang-link is-active" href="/news/2025-07-15-latam-nmr-school/" hreflang="en" lang="en" title="Switch to English" aria-current="true">EN</a> <span class="lang-sep" aria-hidden="true">|</span> <a class="lang-link" href="/es/news/2025-07-15-latam-nmr-school/" hreflang="es" lang="es" title="Cambiar a español">ES</a> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Latam Nmr School</h1> <p class="post-meta"> Created on July 15, 2025 </p> <p class="post-tags"> <i class="fa-solid fa-calendar fa-sm"></i> 2025 </p> </header> <article class="post-content"> <div id="markdown-content"> <p>Presented our poster proposing a continuous-flow Halbach array NMR spectroscopy system for reactive oxygen and nitrogen species in Plasma-Activated Water at the <strong>8th Latin American NMR School</strong> in Cartago, Costa Rica.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Kevin E. Rishor-Villalobos. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 23, 2026. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
 </script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
     addBackToTop();
   </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
-// get the ninja-keys element
-const ninja = document.querySelector('ninja-keys');
+  const ninja = document.querySelector('ninja-keys');
 
-// add the home and posts menu items
-ninja.data = [{
-    id: "nav-about",
-    title: "about",
-    section: "Navigation",
-    handler: () => {
-      window.location.href = "/";
-    },
-  },{id: "nav-publications",
-          title: "publications",
-          description: "Theses and conference posters in reversed chronological order.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "Research and engineering projects in nuclear fusion, atmospheric plasmas, and scientific computing.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Open-source plasma physics analysis pipelines and personal academic website.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "Academic CV of Kevin E. Rishor-Villalobos — Engineering Physics, nuclear fusion, and plasma physics.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "news-presented-our-poster-proposing-a-continuous-flow-halbach-array-nmr-spectroscopy-system-for-reactive-oxygen-and-nitrogen-species-in-plasma-activated-water-at-the-8th-latin-american-nmr-school-in-cartago-costa-rica",
-          title: 'Presented our poster proposing a continuous-flow Halbach array NMR spectroscopy system for reactive...',
-          description: "",
-          section: "News",},{id: "news-awarded-2nd-place-in-the-ieee-ctsoc-research-to-real-life-poster-presentation-at-the-43rd-ieee-conescapan-for-screening-of-significant-parameters-for-plasma-activated-water-generation-via-corona-discharge-forthcoming-in-tecnología-en-marcha",
-          title: 'Awarded **2nd Place** in the IEEE CTSoc _Research to Real Life_ Poster Presentation...',
-          description: "",
-          section: "News",},{id: "news-completed-my-engineering-physics-licentiate-thesis-analysis-of-magnetohydrodynamic-oscillations-at-heliotron-j-with-python-following-my-research-exchange-at-iae-kyoto-university-the-manuscript-and-open-source-python-pipeline-https-github-com-kevin-rishor-analysis-of-mhd-oscillations-at-heliotron-j-with-python-are-now-available-on-github",
-          title: 'Completed my Engineering Physics Licentiate thesis, _Analysis of magnetohydrodynamic oscillations at Heliotron J...',
-          description: "",
-          section: "News",},{id: "news-my-heliotron-j-nuclear-fusion-research-exchange-at-kyoto-university-was-featured-by-tec-noticias-https-www-tec-ac-cr-estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear-radio-e-https-radio-e-org-noticias-reporte-e-noticias-del-9-de-diciembre-and-la-república-https-www-larepublica-net-estudiante-costarricense-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro",
-          title: 'My Heliotron J nuclear fusion research exchange at Kyoto University was featured by...',
-          description: "",
-          section: "News",},{id: "projects-aerohackathon-ii-edition-1st-place",
-          title: 'Aerohackathon II Edition (1st Place)',
-          description: "24-hour design, fabrication, and flight testing of a fixed-wing aeromodel with AeronauTEC and TEC.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/aerohackathon/";
-            },},{id: "projects-heliotron-j-mhd-analysis",
-          title: 'Heliotron J MHD Analysis',
-          description: "Automated Python framework characterizing MHD oscillations, ECE localization, and nonlinear wave-wave coupling at Kyoto University.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/heliotron_j_mhd/";
-            },},{id: "projects-open-source-plasma-signal-processing",
-          title: 'Open-Source Plasma Signal Processing',
-          description: "Index-corrected bicoherence estimators, poloidal NUDFT tools, and upstream jpack v0.9.7 patch in Python.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/jpack_bicoherence/";
-            },},{id: "projects-plasma-activated-water-paw",
-          title: 'Plasma-Activated Water (PAW)',
-          description: "Atmospheric plasma sterilization protocols (IAEA &amp; National Children&#39;s Hospital) and diagnostic design for reactive species.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/paw_sterilization/";
-            },},{id: "projects-stellarator-scr-1-diagnostics",
-          title: 'Stellarator SCR-1 Diagnostics',
-          description: "Langmuir probe diagnostics, experimental execution, and statistical plasma characterization at PlasmaLabTEC.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/scr1_stellarator/";
-            },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/CV_Rishor_Villalobos.pdf", "_blank");
-        },
-      },{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%6B%65%76%69%6E%72%69%73%68%6F%72@%67%6D%61%69%6C.%63%6F%6D", "_blank");
-        },
-      },{
-        id: 'social-github',
-        title: 'GitHub',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://github.com/Kevin-Rishor", "_blank");
-        },
-      },{
-        id: 'social-linkedin',
-        title: 'LinkedIn',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.linkedin.com/in/kevinrishor", "_blank");
-        },
-      },{
-        id: 'social-orcid',
-        title: 'ORCID',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://orcid.org/0009-0008-8682-0670", "_blank");
-        },
-      },{
-      id: 'light-theme',
-      title: 'Change theme to light',
-      description: 'Change the theme of the site to Light',
-      section: 'Theme',
+  ninja.data = [{
+      id: "nav-about",
+      title: "About",
+      section: "Navigation",
       handler: () => {
-        setThemeSetting("light");
+        window.location.href = "/";
       },
-    },
-    {
-      id: 'dark-theme',
-      title: 'Change theme to dark',
-      description: 'Change the theme of the site to Dark',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("dark");
+    },{id: "nav-publications",
+            title: "Publications",
+            description: "Theses and conference posters in reversed chronological order.",
+            section: "Navigation",
+            handler: () => {
+              window.location.href = "/publications/";
+            },
+          },{id: "nav-projects",
+            title: "Projects",
+            description: "Research and engineering projects in nuclear fusion, atmospheric plasmas, and scientific computing.",
+            section: "Navigation",
+            handler: () => {
+              window.location.href = "/projects/";
+            },
+          },{id: "nav-repositories",
+            title: "Repositories",
+            description: "Open-source plasma physics analysis pipelines and personal academic website.",
+            section: "Navigation",
+            handler: () => {
+              window.location.href = "/repositories/";
+            },
+          },{id: "nav-cv",
+            title: "CV",
+            description: "Academic CV of Kevin E. Rishor-Villalobos — Engineering Physics, nuclear fusion, and plasma physics.",
+            section: "Navigation",
+            handler: () => {
+              window.location.href = "/cv/";
+            },
+          },{id: "news-presented-our-poster-proposing-a-continuous-flow-halbach-array-nmr-spectroscopy-system-for-reactive-oxygen-and-nitrogen-species-in-plasma-activated-water-at-the-8th-latin-american-nmr-school-in-cartago-costa-rica",
+              title: "Presented our poster proposing a continuous-flow Halbach array NMR spectroscopy system for reactive...",
+              description: "",
+              section: "News",},{id: "news-awarded-2nd-place-in-the-ieee-ctsoc-research-to-real-life-poster-presentation-at-the-43rd-ieee-conescapan-for-screening-of-significant-parameters-for-plasma-activated-water-generation-via-corona-discharge-forthcoming-in-tecnología-en-marcha",
+              title: "Awarded **2nd Place** in the IEEE CTSoc _Research to Real Life_ Poster Presentation...",
+              description: "",
+              section: "News",},{id: "news-completed-my-engineering-physics-licentiate-thesis-analysis-of-magnetohydrodynamic-oscillations-at-heliotron-j-with-python-following-my-research-exchange-at-iae-kyoto-university-the-manuscript-and-open-source-python-pipeline-https-github-com-kevin-rishor-analysis-of-mhd-oscillations-at-heliotron-j-with-python-are-now-available-on-github",
+              title: "Completed my Engineering Physics Licentiate thesis, _Analysis of magnetohydrodynamic oscillations at Heliotron J...",
+              description: "",
+              section: "News",},{id: "news-my-heliotron-j-nuclear-fusion-research-exchange-at-kyoto-university-was-featured-by-tec-noticias-https-www-tec-ac-cr-estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear-radio-e-https-radio-e-org-noticias-reporte-e-noticias-del-9-de-diciembre-and-la-república-https-www-larepublica-net-estudiante-costarricense-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro",
+              title: "My Heliotron J nuclear fusion research exchange at Kyoto University was featured by...",
+              description: "",
+              section: "News",},{id: "projects-aerohackathon-ii-edition-1st-place",
+              title: "Aerohackathon II Edition (1st Place)",
+              description: "24-hour design, fabrication, and flight testing of a fixed-wing aeromodel with AeronauTEC and TEC.",
+              section: "Projects",handler: () => {
+                  window.location.href = "/projects/aerohackathon/";
+                },},{id: "projects-heliotron-j-mhd-analysis",
+              title: "Heliotron J MHD Analysis",
+              description: "Automated Python framework characterizing MHD oscillations, ECE localization, and nonlinear wave-wave coupling at Kyoto University.",
+              section: "Projects",handler: () => {
+                  window.location.href = "/projects/heliotron_j_mhd/";
+                },},{id: "projects-open-source-plasma-signal-processing",
+              title: "Open-Source Plasma Signal Processing",
+              description: "Index-corrected bicoherence estimators, poloidal NUDFT tools, and upstream jpack v0.9.7 patch in Python.",
+              section: "Projects",handler: () => {
+                  window.location.href = "/projects/jpack_bicoherence/";
+                },},{id: "projects-plasma-activated-water-paw",
+              title: "Plasma-Activated Water (PAW)",
+              description: "Atmospheric plasma sterilization protocols (IAEA \u0026 National Children's Hospital) and diagnostic design for reactive species.",
+              section: "Projects",handler: () => {
+                  window.location.href = "/projects/paw_sterilization/";
+                },},{id: "projects-stellarator-scr-1-diagnostics",
+              title: "Stellarator SCR-1 Diagnostics",
+              description: "Langmuir probe diagnostics, experimental execution, and statistical plasma characterization at PlasmaLabTEC.",
+              section: "Projects",handler: () => {
+                  window.location.href = "/projects/scr1_stellarator/";
+                },},{
+              id: 'social-cv-pdf',
+              title: "CV PDF",
+              section: "Socials",
+              handler: () => {
+                window.open("/assets/pdf/CV_Rishor_Villalobos.pdf", "_blank");
+              },
+            },{
+              id: 'social-email',
+              title: "Email",
+              section: "Socials",
+              handler: () => {
+                const el = document.querySelector(".al-email-protect");
+                if (el) {
+                  el.click();
+                } else {
+                  window.location.href = "mail" + "to:" + "kevinrishor" + "@" + "gmail.com";
+                }
+              },
+            },{
+              id: 'social-github',
+              title: 'GitHub',
+              section: "Socials",
+              handler: () => {
+                window.open("https://github.com/Kevin-Rishor", "_blank");
+              },
+            },{
+              id: 'social-linkedin',
+              title: 'LinkedIn',
+              section: "Socials",
+              handler: () => {
+                window.open("https://www.linkedin.com/in/kevinrishor", "_blank");
+              },
+            },{
+              id: 'social-orcid',
+              title: 'ORCID',
+              section: "Socials",
+              handler: () => {
+                window.open("https://orcid.org/0009-0008-8682-0670", "_blank");
+              },
+            },{
+        id: 'light-theme',
+        title: "Change theme to light",
+        description: "Change the theme of the site to Light",
+        section: "Theme",
+        handler: () => {
+          setThemeSetting("light");
+        },
       },
-    },
-    {
-      id: 'system-theme',
-      title: 'Use system default theme',
-      description: 'Change the theme of the site to System Default',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("system");
+      {
+        id: 'dark-theme',
+        title: "Change theme to dark",
+        description: "Change the theme of the site to Dark",
+        section: "Theme",
+        handler: () => {
+          setThemeSetting("dark");
+        },
       },
-    },];
-
+      {
+        id: 'system-theme',
+        title: "Use system default theme",
+        description: "Change the theme of the site to System Default",
+        section: "Theme",
+        handler: () => {
+          setThemeSetting("system");
+        },
+      },];
 </script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer src="/assets/al_email_protect/js/email-protect.js"></script> </body> </html>
